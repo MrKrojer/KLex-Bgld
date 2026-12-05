@@ -4,7 +4,7 @@ The law built from these sources is read at `austria/burgenland/acts/`; its [`RE
 
 | Source | Kind | Past versions by date | Names the amending act | API or bulk | Format and licence | Notes | Checked |
 |---|---|---|---|---|---|---|---|
-| [RIS (Rechtsinformationssystem des Bundes)](https://www.ris.bka.gv.at) · [OGD API v2.6](https://data.bka.gv.at/ris/api/v2.6/Landesrecht) | Official legislation (`LrKons Burgenland`) | yes | yes (`LGBl.`) | yes (OGD v2.6) | XML/JSON; CC BY 4.0 | Consolidated law with dated paragraph versions (`NOR`/`LBG` documents), each citing its amending Gazette. | 2026-11-10 |
+| [RIS (Rechtsinformationssystem des Bundes)](https://www.ris.bka.gv.at) · [OGD API v2.6](https://data.bka.gv.at/ris/api/v2.6/Landesrecht) | Official legislation (`LrKons Burgenland`) | yes | yes (`LGBl.`) | yes (OGD v2.6) | XML/JSON; CC BY 4.0 | Consolidated law with dated paragraph versions (`NOR`/`LBG` documents), each citing its amending Gazette. | 2026-12-04 |
 
 ## Attribution (CC BY 4.0)
 

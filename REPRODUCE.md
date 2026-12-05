@@ -5,20 +5,20 @@ This file records how the `austria/burgenland/acts` repository was built from th
 ## Short version
 
 ```sh
-python3 -X utf8 tools/build.py --jurisdiction burgenland --repo . --today 2026-11-10 --offline
-python3 -X utf8 tools/check_repo.py --jurisdiction burgenland --repo . --today 2026-11-10
+python3 -X utf8 tools/build.py --jurisdiction burgenland --repo . --today 2026-12-04 --offline
+python3 -X utf8 tools/check_repo.py --jurisdiction burgenland --repo . --today 2026-12-04
 python3 -X utf8 tools/test_repo.py --repo .
 ```
 
-`data/fassungen.json` lists every RIS document (`NOR...` / `LBG...`) used, with the SHA-256 of its XML (sha256 of `data/fassungen.json`: `e37f507b988c8931ce320df7c48d83a36acabea9d17597045b2ad606ba0db8b0`).
+`data/fassungen.json` lists every RIS document (`NOR...` / `LBG...`) used, with the SHA-256 of its XML (sha256 of `data/fassungen.json`: `69a39b845244a16e7a828c2474a4db67dc95d588dc976015949c3932b9580e3b`).
 
-## Coverage (1429 acts, 15328 provisions, 25255 versions in force)
+## Coverage (1429 acts, 15328 provisions, 25285 versions in force)
 
 | Act | Slug | Gesetzesnummer | RIS documents | Provisions | Versions in force | Data notes |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | ALSV | `alsv/` | 10000296 | 7 | 7 | 7 | 0 |
 | Bgld. AWH-VO 2025 | `awh-vo-2025/` | 20001536 | 73 | 73 | 73 | 0 |
-| Bgld. BauG | `baug/` | 10000504 | 153 | 47 | 153 | 1 |
+| Bgld. BauG | `baug/` | 10000504 | 158 | 47 | 158 | 1 |
 | Bgld. BauVO 2008 | `bgld-bauvo-2008/` | 20000684 | 107 | 59 | 107 | 0 |
 | BGLD-BH-UEV-ARBEITS-UND-SOZIALRECHTSDELIKTE | `bgld-bh-uev-arbeits-und-sozialrechtsdelikte/` | 20001554 | 3 | 3 | 3 | 0 |
 | BGLD-BH-UEV-KRAFTFAHRDELIKTE | `bgld-bh-uev-kraftfahrdelikte/` | 20001545 | 3 | 3 | 3 | 0 |
@@ -448,7 +448,7 @@ python3 -X utf8 tools/test_repo.py --repo .
 | DURCHFUEHRUNG-VON-HEILVORKOMMEN-ANALYSEN-ZUGELAS | `durchfuehrung-von-heilvorkommen-analysen-zugelas/` | 20001540 | 3 | 3 | 3 | 0 |
 | DURCHFUEHRUNGSBESTIMMUNGEN-AUF-GRUND-DES-TIERZUC | `durchfuehrungsbestimmungen-auf-grund-des-tierzuc/` | 20001491 | 3 | 3 | 3 | 0 |
 | Bgld. EbBG | `ebbg/` | 20001369 | 2 | 2 | 2 | 0 |
-| Bgld. EEG | `eeg/` | 20001550 | 19 | 19 | 19 | 0 |
+| Bgld. EEG | `eeg/` | 20001550 | 26 | 19 | 26 | 0 |
 | EHRENMEDAILLENVERORDNUNG-FEUERWEHR | `ehrenmedaillenverordnung-feuerwehr/` | 20001274 | 5 | 5 | 5 | 0 |
 | Bgld. EhrenZG | `ehrenzg/` | 10000043 | 25 | 13 | 24 | 1 |
 | EHRUNGSGESETZ | `ehrungsgesetz/` | 20000728 | 9 | 8 | 9 | 0 |
@@ -793,7 +793,7 @@ python3 -X utf8 tools/test_repo.py --repo .
 | HELFERINNEN-UND-HELFERAUSBILDUNGS-VERORDNUNG | `helferinnen-und-helferausbildungs-verordnung/` | 20001172 | 17 | 12 | 17 | 0 |
 | HELMPFLICHT-BEIM-WINTERSPORT | `helmpflicht-beim-wintersport/` | 20000765 | 6 | 6 | 6 | 0 |
 | Bgld. HK-VO 2019 | `hk-vo-2019/` | 20001228 | 201 | 104 | 201 | 0 |
-| Bgld. HKG | `hkg/` | 20001217 | 131 | 60 | 131 | 0 |
+| Bgld. HKG | `hkg/` | 20001217 | 143 | 60 | 143 | 0 |
 | HOECHSTSATZVERORDNUNG | `hoechstsatzverordnung/` | 20001464 | 11 | 5 | 11 | 0 |
 | HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE | `hoechsttarife-fuer-das-bestattergewerbe/` | 10000421 | 16 | 10 | 15 | 2 |
 | HOECHSTZULAESSIGER-SCHWEFELGEHALT-IM-HEIZOEL | `hoechstzulaessiger-schwefelgehalt-im-heizoel/` | 10000164 | 12 | 8 | 12 | 0 |
@@ -883,7 +883,7 @@ python3 -X utf8 tools/test_repo.py --repo .
 | LANDES-PERSONALVERTRETUNGS-WAHLORDNUNG | `landes-personalvertretungs-wahlordnung/` | 10000151 | 58 | 44 | 57 | 2 |
 | LANDES-PERSONALVERTRETUNGSGESETZ | `landes-personalvertretungsgesetz/` | 10000139 | 78 | 34 | 77 | 2 |
 | LANDES-UEBERWACHUNGSGEBUEHRENVERORDNUNG-1984-AUF | `landes-ueberwachungsgebuehrenverordnung-1984-auf/` | 20001163 | 3 | 3 | 3 | 0 |
-| LANDES-UND-GEMEINDEVERWALTUNGSABGABENGESETZ | `landes-und-gemeindeverwaltungsabgabengesetz/` | 10000075 | 34 | 15 | 33 | 2 |
+| LANDES-UND-GEMEINDEVERWALTUNGSABGABENGESETZ | `landes-und-gemeindeverwaltungsabgabengesetz/` | 10000075 | 36 | 15 | 35 | 2 |
 | LANDES-WIEDERVERLAUTBARUNGSGESETZ | `landes-wiederverlautbarungsgesetz/` | 10000195 | 6 | 6 | 6 | 0 |
 | LANDESFONDS-FUER-DIE-OPFER-DES | `landesfonds-fuer-die-opfer-des/` | 20001248 | 4 | 4 | 4 | 0 |
 | LANDESGESELLSCHAFT-F-D-ALLGEMEINVERSORGUNG-MIT-E | `landesgesellschaft-f-d-allgemeinversorgung-mit-e/` | 10000037 | 6 | 5 | 6 | 0 |
@@ -1160,7 +1160,7 @@ python3 -X utf8 tools/test_repo.py --repo .
 | TIERHALTEVERBOTSVERORDNUNG | `tierhalteverbotsverordnung/` | 20001227 | 3 | 3 | 3 | 0 |
 | TIERZUCHTRAT | `tierzuchtrat/` | 20000707 | 12 | 12 | 12 | 0 |
 | TIERZUCHTRAT-BEITRITT-OBEROESTERREICH-UND-KAERNT | `tierzuchtrat-beitritt-oberoesterreich-und-kaernt/` | 20000725 | 2 | 2 | 2 | 0 |
-| Bgld. TMV 2024 | `tmv-2024/` | 20001476 | 9 | 9 | 9 | 0 |
+| Bgld. TMV 2024 | `tmv-2024/` | 20001476 | 11 | 9 | 11 | 0 |
 | TOURISMUSABGABEN-NEUFESTSETZUNG | `tourismusabgaben-neufestsetzung/` | 10000422 | 7 | 7 | 7 | 0 |
 | TOURISMUSVERBAENDE-DELEGIERTE | `tourismusverbaende-delegierte/` | 20001530 | 8 | 6 | 8 | 0 |
 | TOURISMUSVERBAND-BADERSDORF-AUFLOESUNG | `tourismusverband-badersdorf-aufloesung/` | 20000627 | 3 | 3 | 3 | 0 |
@@ -1411,7 +1411,7 @@ python3 -X utf8 tools/test_repo.py --repo .
 | WEITERVERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG | `weiterverleihung-des-rechtes-zur-fuehrung/` | 20000420 | 3 | 3 | 3 | 0 |
 | WEITERVERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0421 | `weiterverleihung-des-rechtes-zur-fuehrung-0421/` | 20000421 | 3 | 3 | 3 | 0 |
 | WERT-BAULANDGRUNDSTUECKE-FUER-GEMEINDEN | `wert-baulandgrundstuecke-fuer-gemeinden/` | 20001533 | 4 | 4 | 4 | 0 |
-| Bgld. WFG 2018 | `wfg-2018/` | 20001187 | 31 | 25 | 31 | 0 |
+| Bgld. WFG 2018 | `wfg-2018/` | 20001187 | 33 | 25 | 33 | 0 |
 | WIEDERERRICHTUNG-DER-ORTSGEMEINDE-KAISERSTEINBRU | `wiedererrichtung-der-ortsgemeinde-kaisersteinbru/` | 20001026 | 3 | 3 | 3 | 0 |
 | WiföG | `wifoeg/` | 10000371 | 38 | 16 | 38 | 0 |
 | WILDSCHADENSERMITTLUNGSVERORDNUNG | `wildschadensermittlungsverordnung/` | 20001148 | 27 | 27 | 27 | 0 |
@@ -1448,8 +1448,8 @@ python3 -X utf8 tools/test_repo.py --repo .
 
 ## Commits
 
-- **2907** law-day commits on `main` (from `1919-09-01` to `2026-11-05`) + 1 documentation commit.
-- **0** future law-day commits on `future` (for amendments promulgated in the Gazette with an `In-force` date after `2026-11-10`).
+- **2911** law-day commits on `main` (from `1919-09-01` to `2026-12-01`) + documentation commits.
+- **0** future law-day commits on `future` (for amendments promulgated in the Gazette with an `In-force` date after `2026-12-04`).
 
 ## Attribution & Licence
 

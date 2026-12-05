@@ -10,7 +10,7 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 | --- | --- | --- | --- | --- | ---: | ---: | --- |
 | ALSV | Allgemeine Landesbedienstetenschutzverordnung | `alsv/` | 10000296 | LGBl. Nr. 35/1992 | 7 | 7 | 1992-04-22 |
 | Bgld. AWH-VO 2025 | Burgenländische Altenwohn- und Pflegeheimverordnung 2025 | `awh-vo-2025/` | 20001536 | LGBl. Nr. 83/2025 | 73 | 73 | 2025-10-29 |
-| Bgld. BauG | Burgenländisches Baugesetz 1997 | `baug/` | 10000504 | LGBl. Nr. 10/1998 | 47 | 153 | 1998-02-01 |
+| Bgld. BauG | Burgenländisches Baugesetz 1997 | `baug/` | 10000504 | LGBl. Nr. 10/1998 | 47 | 158 | 1998-02-01 |
 | Bgld. BauVO 2008 | Burgenländische Bauverordnung 2008 | `bgld-bauvo-2008/` | 20000684 | LGBl. Nr. 63/2008 | 59 | 107 | 2008-07-01 |
 | BGLD-BH-UEV-ARBEITS-UND-SOZIALRECHTSDELIKTE | Bgld. BH-Übertragungsverordnung – Arbeits- und Sozialrechtsdelikte | `bgld-bh-uev-arbeits-und-sozialrechtsdelikte/` | 20001554 | LGBl. Nr. 6/2026 | 3 | 3 | 2026-02-01 |
 | BGLD-BH-UEV-KRAFTFAHRDELIKTE | Bgld. BH-Übertragungsverordnung - Kraftfahrdelikte | `bgld-bh-uev-kraftfahrdelikte/` | 20001545 | LGBl. Nr. 95/2025 | 3 | 3 | 2026-02-01 |
@@ -440,7 +440,7 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 | DURCHFUEHRUNG-VON-HEILVORKOMMEN-ANALYSEN-ZUGELAS | Durchführung von Heilvorkommen-Analysen zugelassenen Institute, Laboratorien und Untersuchungsanstalten | `durchfuehrung-von-heilvorkommen-analysen-zugelas/` | 20001540 | LGBl. Nr. 87/2025 | 3 | 3 | 2025-11-13 |
 | DURCHFUEHRUNGSBESTIMMUNGEN-AUF-GRUND-DES-TIERZUC | Durchführungsbestimmungen auf Grund des Tierzuchtförderungsgesetzes, LGBl. Nr. 9/1959, Aufhebung | `durchfuehrungsbestimmungen-auf-grund-des-tierzuc/` | 20001491 | LGBl. Nr. 95/2024 | 3 | 3 | 2024-12-18 |
 | Bgld. EbBG | Burgenländisches Erneuerbaren-Beschleunigungsgesetz | `ebbg/` | 20001369 | LGBl. Nr. 42/2022 | 2 | 2 | 2022-06-11 |
-| Bgld. EEG | Burgenländisches Energieeffizienzgesetz | `eeg/` | 20001550 | LGBl. Nr. 105/2025 | 19 | 19 | 2025-12-30 |
+| Bgld. EEG | Burgenländisches Energieeffizienzgesetz | `eeg/` | 20001550 | LGBl. Nr. 105/2025 | 19 | 26 | 2025-12-30 |
 | EHRENMEDAILLENVERORDNUNG-FEUERWEHR | Ehrenmedaillenverordnung Feuerwehr | `ehrenmedaillenverordnung-feuerwehr/` | 20001274 | LGBl. Nr. 31/2020 | 5 | 5 | 2020-05-06 |
 | Bgld. EhrenZG | Burgenländisches Ehrenzeichengesetz | `ehrenzg/` | 10000043 | LGBl. Nr. 19/1961 | 13 | 24 | 1961-10-06 |
 | EHRUNGSGESETZ | Burgenländisches Ehrungsgesetz | `ehrungsgesetz/` | 20000728 | LGBl. Nr. 36/2009 | 8 | 9 | 2009-05-06 |
@@ -785,7 +785,7 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 | HELFERINNEN-UND-HELFERAUSBILDUNGS-VERORDNUNG | Burgenländische Helferinnen- und Helferausbildungs-Verordnung | `helferinnen-und-helferausbildungs-verordnung/` | 20001172 | LGBl. Nr. 20/2018 | 12 | 17 | 2018-04-07 |
 | HELMPFLICHT-BEIM-WINTERSPORT | Helmpflicht beim Wintersport | `helmpflicht-beim-wintersport/` | 20000765 | LGBl. Nr. 9/2010 | 6 | 6 | 2010-01-23 |
 | Bgld. HK-VO 2019 | Burgenländische Heizungs- und Klimaanlagenverordnung 2019 | `hk-vo-2019/` | 20001228 | LGBl. Nr. 60/2019 | 104 | 201 | 2019-09-12 |
-| Bgld. HKG | Burgenländisches Heizungs- und Klimaanlagengesetz | `hkg/` | 20001217 | LGBl. Nr. 33/2019 | 60 | 131 | 2019-07-01 |
+| Bgld. HKG | Burgenländisches Heizungs- und Klimaanlagengesetz | `hkg/` | 20001217 | LGBl. Nr. 33/2019 | 60 | 143 | 2019-07-01 |
 | HOECHSTSATZVERORDNUNG | Burgenländische Höchstsatzverordnung | `hoechstsatzverordnung/` | 20001464 | LGBl. Nr. 35/2024 | 5 | 11 | 2024-04-01 |
 | HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE | Höchsttarife für das Bestattergewerbe | `hoechsttarife-fuer-das-bestattergewerbe/` | 10000421 | LGBl. Nr. 73/1995 | 10 | 15 | 1995-11-23 |
 | HOECHSTZULAESSIGER-SCHWEFELGEHALT-IM-HEIZOEL | Höchstzulässiger Schwefelgehalt im Heizöl | `hoechstzulaessiger-schwefelgehalt-im-heizoel/` | 10000164 | LGBl. Nr. 14/1983 | 8 | 12 | 1983-07-12 |
@@ -875,7 +875,7 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 | LANDES-PERSONALVERTRETUNGS-WAHLORDNUNG | Landes-Personalvertretungs-Wahlordnung | `landes-personalvertretungs-wahlordnung/` | 10000151 | LGBl. Nr. 4/1981 | 44 | 57 | 1981-02-19 |
 | LANDES-PERSONALVERTRETUNGSGESETZ | Burgenländisches Landes-Personalvertretungsgesetz | `landes-personalvertretungsgesetz/` | 10000139 | LGBl. Nr. 17/1980 | 34 | 77 | 1980-06-01 |
 | LANDES-UEBERWACHUNGSGEBUEHRENVERORDNUNG-1984-AUF | Landes-Überwachungsgebührenverordnung 1984, Aufhebung | `landes-ueberwachungsgebuehrenverordnung-1984-auf/` | 20001163 | LGBl. Nr. 10/2018 | 3 | 3 | 2018-03-01 |
-| LANDES-UND-GEMEINDEVERWALTUNGSABGABENGESETZ | Landes- und Gemeindeverwaltungsabgabengesetz | `landes-und-gemeindeverwaltungsabgabengesetz/` | 10000075 | LGBl. Nr. 20/1969 | 15 | 33 | 1969-01-01 |
+| LANDES-UND-GEMEINDEVERWALTUNGSABGABENGESETZ | Landes- und Gemeindeverwaltungsabgabengesetz | `landes-und-gemeindeverwaltungsabgabengesetz/` | 10000075 | LGBl. Nr. 20/1969 | 15 | 35 | 1969-01-01 |
 | LANDES-WIEDERVERLAUTBARUNGSGESETZ | Landes-Wiederverlautbarungsgesetz | `landes-wiederverlautbarungsgesetz/` | 10000195 | LGBl. Nr. 55/1987 | 6 | 6 | 1987-09-17 |
 | LANDESFONDS-FUER-DIE-OPFER-DES | Landesfonds für die Opfer des Krieges und Faschismus, Aufhebung | `landesfonds-fuer-die-opfer-des/` | 20001248 | LGBl. Nr. 97/2019 | 4 | 4 | 2019-12-30 |
 | LANDESGESELLSCHAFT-F-D-ALLGEMEINVERSORGUNG-MIT-E | Landesgesellschaft f.d. Allgemeinversorgung mit elektrischer Energie | `landesgesellschaft-f-d-allgemeinversorgung-mit-e/` | 10000037 | LGBl. Nr. 20/1959 | 5 | 6 | 1959-12-24 |
@@ -1152,7 +1152,7 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 | TIERHALTEVERBOTSVERORDNUNG | Tierhalteverbotsverordnung | `tierhalteverbotsverordnung/` | 20001227 | LGBl. Nr. 59/2019 | 3 | 3 | 2019-10-01 |
 | TIERZUCHTRAT | Tierzuchtrat | `tierzuchtrat/` | 20000707 | LGBl. Nr. 98/2008 | 12 | 12 | 2009-01-03 |
 | TIERZUCHTRAT-BEITRITT-OBEROESTERREICH-UND-KAERNT | Tierzuchtrat, Beitritt Oberösterreich und Kärnten | `tierzuchtrat-beitritt-oberoesterreich-und-kaernt/` | 20000725 | LGBl. Nr. 31/2009 | 2 | 2 | 2009-04-03 |
-| Bgld. TMV 2024 | Burgenländische Tiermaterialienverordnung 2024 | `tmv-2024/` | 20001476 | LGBl. Nr. 52/2024 | 9 | 9 | 2024-08-28 |
+| Bgld. TMV 2024 | Burgenländische Tiermaterialienverordnung 2024 | `tmv-2024/` | 20001476 | LGBl. Nr. 52/2024 | 9 | 11 | 2024-08-28 |
 | TOURISMUSABGABEN-NEUFESTSETZUNG | Tourismusabgaben, Neufestsetzung | `tourismusabgaben-neufestsetzung/` | 10000422 | LGBl. Nr. 69/1995 | 7 | 7 | 1996-01-01 |
 | TOURISMUSVERBAENDE-DELEGIERTE | Tourismusverbände, Delegierte | `tourismusverbaende-delegierte/` | 20001530 | LGBl. Nr. 59/2025 | 6 | 8 | 2025-07-19 |
 | TOURISMUSVERBAND-BADERSDORF-AUFLOESUNG | Tourismusverband Badersdorf, Auflösung | `tourismusverband-badersdorf-aufloesung/` | 20000627 | LGBl. Nr. 43/2007 | 3 | 3 | 2007-07-05 |
@@ -1403,7 +1403,7 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 | WEITERVERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG | Weiterverleihung des Rechtes zur Führung der Bezeichnung "Marktgemeinde" an mehrere Gemeinden | `weiterverleihung-des-rechtes-zur-fuehrung/` | 20000420 | LGBl. Nr. 5/1973 | 3 | 3 | 1971-01-01 |
 | WEITERVERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0421 | Weiterverleihung des Rechtes zur Führung der Bezeichnung "Stadtgemeinde" an mehrere Gemeinden | `weiterverleihung-des-rechtes-zur-fuehrung-0421/` | 20000421 | LGBl. Nr. 4/1973 | 3 | 3 | 1971-01-01 |
 | WERT-BAULANDGRUNDSTUECKE-FUER-GEMEINDEN | Wert Baulandgrundstücke für Gemeinden | `wert-baulandgrundstuecke-fuer-gemeinden/` | 20001533 | LGBl. Nr. 69/2025 | 4 | 4 | 2024-01-01 |
-| Bgld. WFG 2018 | Burgenländisches Wohnbauförderungsgesetz 2018 | `wfg-2018/` | 20001187 | LGBl. Nr. 60/2018 | 25 | 31 | 2018-09-01 |
+| Bgld. WFG 2018 | Burgenländisches Wohnbauförderungsgesetz 2018 | `wfg-2018/` | 20001187 | LGBl. Nr. 60/2018 | 25 | 33 | 2018-09-01 |
 | WIEDERERRICHTUNG-DER-ORTSGEMEINDE-KAISERSTEINBRU | Wiedererrichtung der Ortsgemeinde Kaisersteinbruch | `wiedererrichtung-der-ortsgemeinde-kaisersteinbru/` | 20001026 | LGBl. Nr. 1/1952 | 3 | 3 | 1952-02-07 |
 | WiföG | Landes-Wirtschaftsförderungsgesetz 1994 | `wifoeg/` | 10000371 | LGBl. Nr. 33/1994 | 16 | 38 | 1994-01-01 |
 | WILDSCHADENSERMITTLUNGSVERORDNUNG | Burgenländische Wildschadensermittlungsverordnung | `wildschadensermittlungsverordnung/` | 20001148 | LGBl. Nr. 61/2017 | 27 | 27 | 2017-11-15 |
@@ -1442,8 +1442,8 @@ Each amending law is one commit, credited to that law (`LGBl. Nr. 40/2024`) and 
 
 | Question | Command |
 | --- | --- |
-| What did ALSV § 1 say on 2026-11-05? | `python tools/stand_am.py 2026-11-05 alsv par-0001.md` |
-| The whole Bgld. AWH-VO 2025 as it stood on 2026-11-05 | `python tools/stand_am.py 2026-11-05 awh-vo-2025` |
+| What did ALSV § 1 say on 2026-12-01? | `python tools/stand_am.py 2026-12-01 alsv par-0001.md` |
+| The whole Bgld. AWH-VO 2025 as it stood on 2026-12-01 | `python tools/stand_am.py 2026-12-01 awh-vo-2025` |
 | Which law wrote each paragraph of `awh-vo-2025/par-0001.md`? | `git blame awh-vo-2025/par-0001.md` |
 | Every change to `awh-vo-2025/par-0001.md`, with the law and the day | `git log --follow --format="%an %(trailers:key=In-force,valueonly,separator=)" awh-vo-2025/par-0001.md` |
 | Everything one law changed | `git show --stat bgbl/1994/504` |

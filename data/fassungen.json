@@ -1,5 +1,5 @@
 {
- "built": "2026-11-10",
+ "built": "2026-12-04",
  "jurisdiction": "AT-1",
  "path": "austria/burgenland/acts",
  "source": "https://data.bka.gv.at/ris/api/v2.6/Landesrecht",
@@ -1079,7 +1079,7 @@
    "kurztitel": "Burgenländisches Baugesetz 1997",
    "titel": "",
    "stamm": "LGBl. Nr. 10/1998",
-   "documents": 153,
+   "documents": 158,
    "provisions": [
     {
      "apa": "§ 0",
@@ -1163,7 +1163,7 @@
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 106/2025",
        "sha256": "582a944637d9f6b4428f9a8c2d8d30435657f57a88b67dac1883f02d11248f6c",
-       "aenderung": "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 42/2022 (XXII. Gp. IA 1322 AB 1337 ) [CELEX Nr. 32018L2001, 32019L0944] LGBl. Nr. 11/2024 (XXII. Gp. RV 2334 AB 2348 ) [CELEX Nr. 32012L0018] LGBl. Nr. 42/2024 (XXII. Gp. IA 2518 AB 2541 ) LGBl. Nr. 97/2024 (XXII. Gp. RV 2742 AB 2777 ) LGBl. Nr. 19/2025 (XXII. Gp. RV 0042 AB 0065 ) [CELEX Nr. 32023L1791, 32023L2413, 32018R1999] LGBl. Nr. 106/2025 (XXIII. Gp. RV 0432 AB 0464 ) [CELEX Nr. 32023L1791, 32023L2413] LGBl. Nr. 51/2026 (XXIII. Gp. RV 0710 AB 0743 ) [CELEX Nr. 32024L1275]"
+       "aenderung": "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 42/2022 (XXII. Gp. IA 1322 AB 1337 ) [CELEX Nr. 32018L2001, 32019L0944] LGBl. Nr. 11/2024 (XXII. Gp. RV 2334 AB 2348 ) [CELEX Nr. 32012L0018] LGBl. Nr. 42/2024 (XXII. Gp. IA 2518 AB 2541 ) LGBl. Nr. 97/2024 (XXII. Gp. RV 2742 AB 2777 ) LGBl. Nr. 19/2025 (XXII. Gp. RV 0042 AB 0065 ) [CELEX Nr. 32023L1791, 32023L2413, 32018R1999] LGBl. Nr. 106/2025 (XXIII. Gp. RV 0432 AB 0464 ) [CELEX Nr. 32023L1791, 32023L2413] LGBl. Nr. 51/2026 (XXIII. Gp. RV 0710 AB 0743 ) [CELEX Nr. 32024L1275] LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
       }
      ]
     },
@@ -1285,9 +1285,16 @@
       {
        "id": "LBG40028941",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 106/2025",
        "sha256": "03a66e7413d4ecac915e6aa6f69d05727554d50b23d029ad55aef79075b5018a"
+      },
+      {
+       "id": "LBG40029790",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "ee03b5400662cc47380d3bc02e28d903d4c081143d2de4893e6ccd55748b36bd"
       }
      ]
     },
@@ -1702,9 +1709,16 @@
       {
        "id": "LBG40027450",
        "from": "2024-12-19",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 97/2024",
        "sha256": "204bf8ec698f263cfde469276a54b004a5694504fb91b1d9f5c8daeb455bd79e"
+      },
+      {
+       "id": "LBG40029791",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "3aa9d50ad75983902412e5a5606498e35de9e6e9e9ddad5398e05fb1e1c4c2d5"
       }
      ]
     },
@@ -2280,9 +2294,16 @@
       {
        "id": "LBG40020744",
        "from": "2019-04-11",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 29/2019",
        "sha256": "5ca0269415b5beaa18101aa17544551d964bfdb23e44ae15ce9bd5e2b6abd432"
+      },
+      {
+       "id": "LBG40029792",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "498b2461126ea3a85b4141865216610f6ba427fba44085c5df8ce24f3dcde619"
       }
      ]
     },
@@ -2384,9 +2405,16 @@
       {
        "id": "LBG40029489",
        "from": "2026-07-02",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 51/2026",
        "sha256": "b287a5d015b47e25683388c23163b86890dd908678a430fb14602f2a3990d13b"
+      },
+      {
+       "id": "LBG40029793",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "325b55bd054aee6da582977976df258e58830af57f2d9af9916aec22e53dc61a"
       }
      ]
     },
@@ -2425,9 +2453,16 @@
       {
        "id": "LBG40027882",
        "from": "2025-05-13",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 19/2025",
        "sha256": "e7f4d4be1a2a7c20c69ed5fb3c98e514c202f9e0be4e4ac5e48355dcc7a97737"
+      },
+      {
+       "id": "LBG40029794",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 10/1998 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "8b17612c81133cd8e396a0be00781fb9dc90409c3ad0b8f41341d035ed84e3d9"
       }
      ]
     },
@@ -2455,7 +2490,7 @@
     "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 )",
     "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 42/2022 (XXII. Gp. IA 1322 AB 1337 ) [CELEX Nr. 32018L2001, 32019L0944] LGBl. Nr. 11/2024 (XXII. Gp. RV 2334 AB 2348 ) [CELEX Nr. 32012L0018] LGBl. Nr. 42/2024 (XXII. Gp. IA 2518 AB 2541 ) LGBl. Nr. 97/2024 (XXII. Gp. RV 2742 AB 2777 )",
     "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 42/2022 (XXII. Gp. IA 1322 AB 1337 ) [CELEX Nr. 32018L2001, 32019L0944] LGBl. Nr. 11/2024 (XXII. Gp. RV 2334 AB 2348 ) [CELEX Nr. 32012L0018] LGBl. Nr. 42/2024 (XXII. Gp. IA 2518 AB 2541 ) LGBl. Nr. 97/2024 (XXII. Gp. RV 2742 AB 2777 ) LGBl. Nr. 19/2025 (XXII. Gp. RV 0042 AB 0065 ) [CELEX Nr. 32023L1791, 32023L2413, 32018R1999]",
-    "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 42/2022 (XXII. Gp. IA 1322 AB 1337 ) [CELEX Nr. 32018L2001, 32019L0944] LGBl. Nr. 11/2024 (XXII. Gp. RV 2334 AB 2348 ) [CELEX Nr. 32012L0018] LGBl. Nr. 42/2024 (XXII. Gp. IA 2518 AB 2541 ) LGBl. Nr. 97/2024 (XXII. Gp. RV 2742 AB 2777 ) LGBl. Nr. 19/2025 (XXII. Gp. RV 0042 AB 0065 ) [CELEX Nr. 32023L1791, 32023L2413, 32018R1999] LGBl. Nr. 106/2025 (XXIII. Gp. RV 0432 AB 0464 ) [CELEX Nr. 32023L1791, 32023L2413] LGBl. Nr. 51/2026 (XXIII. Gp. RV 0710 AB 0743 ) [CELEX Nr. 32024L1275]"
+    "LGBl. Nr. 42/2001 (DFB) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2003 (VfGH) LGBl. Nr. 18/2005 (XVIII. Gp. RV 887 AB 893 ) LGBl. Nr. 13/2006 (XIX. Gp. RV 9 AB 25 ) LGBl. Nr. 53/2008 (XIX. Gp. RV 772 AB 785 ) [CELEX Nr. 32002L0091] LGBl. Nr. 7/2010 (XIX. Gp. RV 1266 AB 1288 ) LGBl. Nr. 11/2013 (XX. Gp. RV 388 AB 653 ) [CELEX Nr. 32010L0031] LGBl. Nr. 79/2013 (XX. Gp. RV 783 AB 799 ) LGBl. Nr. 29/2019 (XXI. Gp. RV 1609 AB 1716 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 42/2022 (XXII. Gp. IA 1322 AB 1337 ) [CELEX Nr. 32018L2001, 32019L0944] LGBl. Nr. 11/2024 (XXII. Gp. RV 2334 AB 2348 ) [CELEX Nr. 32012L0018] LGBl. Nr. 42/2024 (XXII. Gp. IA 2518 AB 2541 ) LGBl. Nr. 97/2024 (XXII. Gp. RV 2742 AB 2777 ) LGBl. Nr. 19/2025 (XXII. Gp. RV 0042 AB 0065 ) [CELEX Nr. 32023L1791, 32023L2413, 32018R1999] LGBl. Nr. 106/2025 (XXIII. Gp. RV 0432 AB 0464 ) [CELEX Nr. 32023L1791, 32023L2413] LGBl. Nr. 51/2026 (XXIII. Gp. RV 0710 AB 0743 ) [CELEX Nr. 32024L1275] LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
    ],
    "not_in_force": [],
    "data_notes": [
@@ -2526,7 +2561,7 @@
        "id": "LBG40029772",
        "from": "2026-11-05",
        "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 63/2008 zuletzt geändert durch LGBl. Nr. 76/2026",
+       "kundmachungsorgan": "LGBl. Nr. 63/2008 zuletzt geändert durch LGBl. Nr. 75/2026",
        "sha256": "cb615da4d8e8890fe428ead94ba851dc6b202ce36a489cac2fe40f430451a170",
        "aenderung": "LGBl. Nr. 12/2013 [CELEX Nr. 32010L0031] LGBl. Nr. 27/2015 [CELEX Nr. 32010L0031] LGBl. Nr. 72/2016 [CELEX Nr. 32014L0033, 32014L0061] LGBl. Nr. 17/2017 [CELEX Nr. 32010L0031, 32014L0094] LGBl. Nr. 22/2021 [CELEX Nr. 32013L0059, 32018L0844] LGBl. Nr. 89/2022 [CELEX Nr. 32018L0844] LGBl. Nr. 44/2023 [CELEX Nr. 32018L0844] LGBl. Nr. 18/2025 [CELEX Nr. 32018L0844] LGBl. Nr. 75/2026 [CELEX Nr. 32024L1275]"
       }
@@ -6281,13 +6316,13 @@
       {
        "id": "LBG40018460",
        "from": "2017-10-02",
-       "to": "2026-12-31",
+       "to": "2027-06-30",
        "kundmachungsorgan": "LGBl. Nr. 55/2003 zuletzt geändert durch LGBl. Nr. 83/2016",
        "sha256": "5557deafbbd23e78908000518c140bd8488987965c3020de2c2a0b95dd5af30c"
       },
       {
        "id": "LBG40028808",
-       "from": "2027-01-01",
+       "from": "2027-07-01",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 55/2003 zuletzt geändert durch LGBl. Nr. 97/2025",
        "sha256": "92a8baff33ff883d261cd7d3ba2f3432c228953881560c143d9b90b26c4d3f96"
@@ -68985,7 +69020,7 @@
    "kurztitel": "Burgenländisches Energieeffizienzgesetz",
    "titel": "",
    "stamm": "LGBl. Nr. 105/2025",
-   "documents": 19,
+   "documents": 26,
    "provisions": [
     {
      "apa": "§ 0",
@@ -68996,7 +69031,8 @@
        "from": "2025-12-30",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
-       "sha256": "186cedae7d3f96fc7fed7d09f5119691603d28f197e87d06e037a3509066addd"
+       "sha256": "186cedae7d3f96fc7fed7d09f5119691603d28f197e87d06e037a3509066addd",
+       "aenderung": "LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
       }
      ]
     },
@@ -69020,9 +69056,16 @@
       {
        "id": "LBG40028918",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "4a4cd2927a91bd08f7f730967b3ba3d2e6aca125100718b78ae4eee4b1d2f8a1"
+      },
+      {
+       "id": "LBG40029795",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "bb40fe6a4a5e2b84d01f531aa1359645d0cbbd8eb2777206147203f589d14fc1"
       }
      ]
     },
@@ -69046,9 +69089,16 @@
       {
        "id": "LBG40028917",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "f6948eb45d09894149d4143f5f06c73ee567a62ba57d8e3fe1b7330b33813f4a"
+      },
+      {
+       "id": "LBG40029796",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "541caae275f867fa6b5a40ce860385175a2f71154da890cc275ceb871ccb4cca"
       }
      ]
     },
@@ -69059,9 +69109,16 @@
       {
        "id": "LBG40028916",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "0737591990bac685dcbc4caccff79fb0ccfa00f5cf63f7841cb9c73d57734581"
+      },
+      {
+       "id": "LBG40029797",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "33cd2a01041fb113040201e2168e3e598d73a433ac0257ee71025705394b664a"
       }
      ]
     },
@@ -69111,9 +69168,16 @@
       {
        "id": "LBG40028912",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "17fb6b6fedac2d82833e7b8124f432e299808617e515f5c1445a999f2973ac9a"
+      },
+      {
+       "id": "LBG40029798",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "90a21d2b3456d3db65f84a9a231baa04ca6b4558ebba9e9c13eb582ffb7f28b9"
       }
      ]
     },
@@ -69163,9 +69227,16 @@
       {
        "id": "LBG40028908",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "0be912821045d0398fed908bbf7c66c09d28cd1be4fe442cd163497763f20a2c"
+      },
+      {
+       "id": "LBG40029799",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "e09a52b95f2cda06a8f5c51e933c9086ce9e94969d03efef2c72634fde2835e7"
       }
      ]
     },
@@ -69215,9 +69286,16 @@
       {
        "id": "LBG40028920",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "0123e2dd837cfd40d52325cbf8721e60d92676e40e2d73e51113f12b36535d22"
+      },
+      {
+       "id": "LBG40029800",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "76d6f0b0a3de8b3eb5f59a6baad82bff330f9e39b73f619fe8454a661a6574e1"
       }
      ]
     },
@@ -69228,14 +69306,23 @@
       {
        "id": "LBG40028921",
        "from": "2025-12-30",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 105/2025",
        "sha256": "c6ba8aa2c8a37ad11aafaf4abd9b6483ff0d83466636b6f381445d879a49a810"
+      },
+      {
+       "id": "LBG40029801",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 105/2025 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "2190655e0cf1f485494a7d9192e95757b3fb4ac797b2b76a26add5f733882c59"
       }
      ]
     }
    ],
-   "materialien": [],
+   "materialien": [
+    "LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
+   ],
    "not_in_force": [],
    "data_notes": []
   },
@@ -73351,13 +73438,13 @@
       {
        "id": "LBG40018598",
        "from": "2017-10-02",
-       "to": "2026-12-31",
+       "to": "2027-06-30",
        "kundmachungsorgan": "LGBl. Nr. 56/2003 zuletzt geändert durch LGBl. Nr. 83/2016",
        "sha256": "860c5b59757f37aaf2d342550d031a83639939031ae1f391d339e0bf7aa215ab"
       },
       {
        "id": "LBG40028794",
-       "from": "2027-01-01",
+       "from": "2027-07-01",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 56/2003 zuletzt geändert durch LGBl. Nr. 97/2025",
        "sha256": "19d5083b181bf1e3132cb6e74dc6230654c19f6fafa535d63f08444be39c757c"
@@ -93799,8 +93886,8 @@
       {
        "id": "LBG40028760",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 85/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 85/2025 zuletzt geändert durch LGBl. Nr. 80/2026",
        "sha256": "d2b5115baee1e308b6fbf0dca168984b47903160b90961c266f8ce12e6922632"
       }
      ]
@@ -93812,8 +93899,8 @@
       {
        "id": "LBG40028757",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 85/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 85/2025 zuletzt geändert durch LGBl. Nr. 80/2026",
        "sha256": "c3846fa051f62de120f4bc6ffb2af6be5c32fb4b81212f9d257d96cb2bf87121"
       }
      ]
@@ -93825,8 +93912,8 @@
       {
        "id": "LBG40028758",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 85/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 85/2025 zuletzt geändert durch LGBl. Nr. 80/2026",
        "sha256": "baee9151a6f5f39f86afec8e97deb4c4db28aaf08529ad4572a29c76dfdf95be"
       }
      ]
@@ -93838,8 +93925,8 @@
       {
        "id": "LBG40028759",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 85/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 85/2025 zuletzt geändert durch LGBl. Nr. 80/2026",
        "sha256": "05ad4b7e767256f7741d6de7fec8a621ad60c7fb8b3fce2afe684c67bfc31946"
       }
      ]
@@ -124074,13 +124161,13 @@
       {
        "id": "LBG40028843",
        "from": "2025-12-12",
-       "to": "2026-12-31",
+       "to": "2027-06-30",
        "kundmachungsorgan": "LGBl. Nr. 54/1992 zuletzt geändert durch LGBl. Nr. 97/2025",
        "sha256": "186ce8e07b729862b63770d29431a7c6ee2e0e85d0bc758e9edcb176780f11f6"
       },
       {
        "id": "LBG40028849",
-       "from": "2027-01-01",
+       "from": "2027-07-01",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 54/1992 zuletzt geändert durch LGBl. Nr. 97/2025",
        "sha256": "476bfa1c79d9eebd490dc3def88f56b636d1a8f4dc26262219abe89bd5368057"
@@ -124442,13 +124529,13 @@
       {
        "id": "LBG40024298",
        "from": "2021-12-24",
-       "to": "2026-12-31",
+       "to": "2027-06-30",
        "kundmachungsorgan": "LGBl. Nr. 54/1992 zuletzt geändert durch LGBl. Nr. 92/2021",
        "sha256": "ebf3d25679aa18ce14fea84e7837c6e6ac0ea9129fae52e25c938b00521969a1"
       },
       {
        "id": "LBG40028845",
-       "from": "2027-01-01",
+       "from": "2027-07-01",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 54/1992 zuletzt geändert durch LGBl. Nr. 97/2025",
        "sha256": "2e95eda00cbb7f34fdc941fd0a072373ab66dbf3d3e7a46cfd2433ae81772d0c"
@@ -147508,7 +147595,7 @@
    "kurztitel": "Burgenländisches Heizungs- und Klimaanlagengesetz",
    "titel": "",
    "stamm": "LGBl. Nr. 33/2019",
-   "documents": 131,
+   "documents": 143,
    "provisions": [
     {
      "apa": "§ 0",
@@ -147525,10 +147612,18 @@
       {
        "id": "LBG40023933",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "809b6c3fc470a8f2b9b067b833d997ab11e2fe4a74a9b83ea511ad545e8621e2",
        "aenderung": "LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 31/2021 (XXII. Gp. RV 659 AB 704 ) LGBl. Nr. 70/2021 (XXII. Gp. RV 899 AB 984 ) [CELEX Nr. 32014R0517, 32017R1369, 32018L0844] LGBl. Nr. 71/2022 (XXII. Gp. RV 1459 AB 1520 ) [CELEX Nr. 32015L2193] LGBl. Nr. 83/2024 (XXII. Gp. RV 2686 AB 2712 ) [CELEX Nr. 32015L2193, 32024L1275] LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233]"
+      },
+      {
+       "id": "LBG40029802",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "19d7fd373d42e2cd1c602f4fcf362e9777558d5e9f5266c2c34caef6dcc2b695",
+       "aenderung": "LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 31/2021 (XXII. Gp. RV 659 AB 704 ) LGBl. Nr. 70/2021 (XXII. Gp. RV 899 AB 984 ) [CELEX Nr. 32014R0517, 32017R1369, 32018L0844] LGBl. Nr. 71/2022 (XXII. Gp. RV 1459 AB 1520 ) [CELEX Nr. 32015L2193] LGBl. Nr. 83/2024 (XXII. Gp. RV 2686 AB 2712 ) [CELEX Nr. 32015L2193, 32024L1275] LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233] LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
       }
      ]
     },
@@ -147600,9 +147695,16 @@
       {
        "id": "LBG40024974",
        "from": "2022-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 71/2022",
        "sha256": "45bbf05293f6044d83574ec449bed07e2dcafe1ebc81bef00fabd21a21aaa51f"
+      },
+      {
+       "id": "LBG40029803",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "5752b5ce3a9c0a591a2478b515e3fe7b7388fdbdfe12800ceaddb801006bc4fe"
       }
      ]
     },
@@ -148227,9 +148329,16 @@
       {
        "id": "LBG40023959",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "7fb7915fcba5cfb31ad731156595ca9190ef5e92c8bccf750f6cbc354736049f"
+      },
+      {
+       "id": "LBG40029804",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "7f7e104d255029ccd6af4ad4b7597667b37b96f26c04ca9b32e3874f17c32a96"
       }
      ]
     },
@@ -148307,9 +148416,16 @@
       {
        "id": "LBG40023977",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "7e1083ffff24b64868510fcacfefa2bd6c189f5ad36fddc95159b3a5f149aa59"
+      },
+      {
+       "id": "LBG40029805",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "5586f770304fab5dea2882e2a1464dff2c6bd78ca069bf78a33158a43a65cef1"
       }
      ]
     },
@@ -148320,9 +148436,16 @@
       {
        "id": "LBG40023978",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "11731ee999d3949d9215680a0509e34e8d60a19fad67831b78ec132352f8b7a9"
+      },
+      {
+       "id": "LBG40029806",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "ba374407991e418089814427de4dd4b49efcc1ee2881ea9b590290167354f361"
       }
      ]
     },
@@ -148340,9 +148463,16 @@
       {
        "id": "LBG40023962",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "4166bdb4c7d80feca363de0194773ed84f6d74513864a9c8488e0b5b46e97498"
+      },
+      {
+       "id": "LBG40029807",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "6246bf654e33798c8a88b61ade74ec70c63307ff7b86e50ab4c4a1ea65da913a"
       }
      ]
     },
@@ -148360,9 +148490,16 @@
       {
        "id": "LBG40023963",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "033a61d70a4bc96726d007b26adfde4f55f8cb3c0c1111fa4a79d019c41ddf0e"
+      },
+      {
+       "id": "LBG40029808",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "26bce928e81302bbbd3c6d0054f38ec212f3ae31b880527fde5467d101008b9d"
       }
      ]
     },
@@ -148380,9 +148517,16 @@
       {
        "id": "LBG40023964",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "7283854f8f46ab80248511136c6d0c120f23e5467bfaf67bb9c294dc2daa09e6"
+      },
+      {
+       "id": "LBG40029809",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "abc158e230a27bc1a43e2d24efa1e6c4631154ff9dd3ae8e2fbdbac63e031711"
       }
      ]
     },
@@ -148400,9 +148544,16 @@
       {
        "id": "LBG40023965",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "9abdddb81168c319e95ae65fc734474f2a10c5c863b4f5c712d959d5eb4e6900"
+      },
+      {
+       "id": "LBG40029810",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "80723ab6534c7b56c02e4dd3533ddf39ebb4b74f5f9cfdea7a6b6db0ec2cf11f"
       }
      ]
     },
@@ -148420,9 +148571,16 @@
       {
        "id": "LBG40023966",
        "from": "2021-09-29",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 70/2021",
        "sha256": "2c5b1011b5abdb2029b05496079275354ac7d1362b1f7bb69f40deb1b250a584"
+      },
+      {
+       "id": "LBG40029811",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "82e955ec056c9ed3667777b1212cf5d6d3e8f4cec3cad8e5c6c03cfec317fcdd"
       }
      ]
     },
@@ -148674,9 +148832,16 @@
       {
        "id": "LBG40029287",
        "from": "2026-05-13",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 40/2026",
        "sha256": "01e33adc5cb444eeeecfd8c99259caf9a6eb2d0635af883698ed0f8309e4922f"
+      },
+      {
+       "id": "LBG40029812",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "930f2fc089390ddf8050f0d4080f1b3ec4acc5d1fbfbc8032aad6676728ce57e"
       }
      ]
     },
@@ -148783,16 +148948,24 @@
       {
        "id": "LBG40029288",
        "from": "2026-05-13",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 40/2026",
        "sha256": "cc71465056f5079aed52e759b2705590ca9ed059f92c60799f82afb0c8c5250c"
+      },
+      {
+       "id": "LBG40029813",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 33/2019 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "0c574ecd102ccc51e5268e3f1f57c837759147bf8dee0f4be69bc1feea3f1f70"
       }
      ]
     }
    ],
    "materialien": [
     "LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 31/2021 (XXII. Gp. RV 659 AB 704 )",
-    "LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 31/2021 (XXII. Gp. RV 659 AB 704 ) LGBl. Nr. 70/2021 (XXII. Gp. RV 899 AB 984 ) [CELEX Nr. 32014R0517, 32017R1369, 32018L0844] LGBl. Nr. 71/2022 (XXII. Gp. RV 1459 AB 1520 ) [CELEX Nr. 32015L2193] LGBl. Nr. 83/2024 (XXII. Gp. RV 2686 AB 2712 ) [CELEX Nr. 32015L2193, 32024L1275] LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233]"
+    "LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 31/2021 (XXII. Gp. RV 659 AB 704 ) LGBl. Nr. 70/2021 (XXII. Gp. RV 899 AB 984 ) [CELEX Nr. 32014R0517, 32017R1369, 32018L0844] LGBl. Nr. 71/2022 (XXII. Gp. RV 1459 AB 1520 ) [CELEX Nr. 32015L2193] LGBl. Nr. 83/2024 (XXII. Gp. RV 2686 AB 2712 ) [CELEX Nr. 32015L2193, 32024L1275] LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233]",
+    "LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 31/2021 (XXII. Gp. RV 659 AB 704 ) LGBl. Nr. 70/2021 (XXII. Gp. RV 899 AB 984 ) [CELEX Nr. 32014R0517, 32017R1369, 32018L0844] LGBl. Nr. 71/2022 (XXII. Gp. RV 1459 AB 1520 ) [CELEX Nr. 32015L2193] LGBl. Nr. 83/2024 (XXII. Gp. RV 2686 AB 2712 ) [CELEX Nr. 32015L2193, 32024L1275] LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233] LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
    ],
    "not_in_force": [],
    "data_notes": []
@@ -159034,8 +159207,8 @@
       {
        "id": "LBG40028756",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 84/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 84/2025 aufgehoben durch LGBl. Nr. 78/2026",
        "sha256": "db225a5ef7a2240c7cc76d8cba6f62cebc5409b5fde680a2e8de7d8d3bfd09b4"
       }
      ]
@@ -159047,8 +159220,8 @@
       {
        "id": "LBG40028753",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 84/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 84/2025 aufgehoben durch LGBl. Nr. 78/2026",
        "sha256": "cc8a4aafea6aa41c873cbfed66fdc7b3201ed1a4ec1eb012cabdd023e6d50344"
       }
      ]
@@ -159060,8 +159233,8 @@
       {
        "id": "LBG40028754",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 84/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 84/2025 aufgehoben durch LGBl. Nr. 78/2026",
        "sha256": "39d9861ca33299595ac34fc7a5efecddc94ef46d8de8504fc0cf79ad7438a2f3"
       }
      ]
@@ -159073,8 +159246,8 @@
       {
        "id": "LBG40028755",
        "from": "2026-01-01",
-       "to": null,
-       "kundmachungsorgan": "LGBl. Nr. 84/2025",
+       "to": "2026-12-31",
+       "kundmachungsorgan": "LGBl. Nr. 84/2025 aufgehoben durch LGBl. Nr. 78/2026",
        "sha256": "034a98518f946aff5e5ad5029efb463bf1ea2372b33cced65a575de70e6e2bc8"
       }
      ]
@@ -180040,7 +180213,7 @@
    "kurztitel": "Landes- und Gemeindeverwaltungsabgabengesetz",
    "titel": "",
    "stamm": "LGBl. Nr. 20/1969",
-   "documents": 34,
+   "documents": 36,
    "provisions": [
     {
      "apa": "§ 0",
@@ -180052,7 +180225,7 @@
        "to": "1969-11-27",
        "kundmachungsorgan": "LGBl. Nr. 20/1969",
        "sha256": "f7d2070a9da788d459f53b8a0ab1bfb2dfd17b296ead1b40f0a7dd31d7593b85",
-       "aenderung": "LGBl. Nr. 12/1983 (XIV. Gp. RV 15 AB 17 ) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2008 (XIX. Gp. RV 819 AB 833 ) LGBl. Nr. 10/2010 (XIX. Gp. RV 1306 AB 1310 ) LGBl. Nr. 28/2012 (XX. Gp. RV 407 AB 422 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 )"
+       "aenderung": "LGBl. Nr. 12/1983 (XIV. Gp. RV 15 AB 17 ) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2008 (XIX. Gp. RV 819 AB 833 ) LGBl. Nr. 10/2010 (XIX. Gp. RV 1306 AB 1310 ) LGBl. Nr. 28/2012 (XX. Gp. RV 407 AB 422 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 77/2026 (XXIII. Gp. RV 0726 AB 0821 )"
       },
       {
        "id": "LBG40012071",
@@ -180184,9 +180357,16 @@
       {
        "id": "LBG40013273",
        "from": "2012-04-28",
-       "to": null,
+       "to": "2026-11-16",
        "kundmachungsorgan": "LGBl. Nr. 20/1969 zuletzt geändert durch LGBl. Nr. 28/2012",
        "sha256": "c21793a5734f525bb5e78f116050d286fe1e0de42c9ed710cd4cffd8a7925f5f"
+      },
+      {
+       "id": "LBG40029784",
+       "from": "2026-11-17",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 20/1969 zuletzt geändert durch LGBl. Nr. 77/2026",
+       "sha256": "4f2f9fe134bd26fb25e80d4f5545b1a3913ddb27c7b9af28ddda10fdc9f3bcf3"
       }
      ]
     },
@@ -180362,9 +180542,16 @@
       {
        "id": "LBG40023210",
        "from": "2020-12-17",
-       "to": null,
+       "to": "2026-11-16",
        "kundmachungsorgan": "LGBl. Nr. 20/1969 zuletzt geändert durch LGBl. Nr. 83/2020",
        "sha256": "92f0711a5f7e2d0d877e3a1cbbb666ff7e6815801802ae44a547a2d1243ed596"
+      },
+      {
+       "id": "LBG40029785",
+       "from": "2026-11-17",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 20/1969 zuletzt geändert durch LGBl. Nr. 77/2026",
+       "sha256": "d96a330fbe2b040934d83c64b5575ecf9aa5111662ed5f5c997a983929b38524"
       }
      ]
     }
@@ -180374,7 +180561,7 @@
     "LGBl. Nr. 12/1983 LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127)",
     "LGBl. Nr. 12/1983 LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127) LGBl. Nr. 74/2008 (XIX. Gp. RV 819 AB 833 )",
     "LGBl. Nr. 12/1983 LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127) LGBl. Nr. 74/2008 (XIX. Gp. RV 819 AB 833 ) LGBl. Nr. 10/2010 (XIX. Gp. RV 1306 AB 1310 )",
-    "LGBl. Nr. 12/1983 (XIV. Gp. RV 15 AB 17 ) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2008 (XIX. Gp. RV 819 AB 833 ) LGBl. Nr. 10/2010 (XIX. Gp. RV 1306 AB 1310 ) LGBl. Nr. 28/2012 (XX. Gp. RV 407 AB 422 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 )"
+    "LGBl. Nr. 12/1983 (XIV. Gp. RV 15 AB 17 ) LGBl. Nr. 32/2001 (XVIII. Gp. RV 111 AB 127 ) LGBl. Nr. 74/2008 (XIX. Gp. RV 819 AB 833 ) LGBl. Nr. 10/2010 (XIX. Gp. RV 1306 AB 1310 ) LGBl. Nr. 28/2012 (XX. Gp. RV 407 AB 422 ) LGBl. Nr. 25/2020 (XXII. Gp. IA 34 AB 43 AB 44 ) LGBl. Nr. 83/2020 (XXII. Gp. IA 412 AB 427 ) LGBl. Nr. 77/2026 (XXIII. Gp. RV 0726 AB 0821 )"
    ],
    "not_in_force": [
     "LBG11000075"
@@ -243987,13 +244174,13 @@
       {
        "id": "LBG40018654",
        "from": "2017-10-02",
-       "to": "2026-12-31",
+       "to": "2027-06-30",
        "kundmachungsorgan": "LGBl. Nr. 57/2003 zuletzt geändert durch LGBl. Nr. 83/2016",
        "sha256": "72a2be3977b5832368c79ba34b5e50f0de982f2b4c8cfcdbdf1c8dc7a58a600c"
       },
       {
        "id": "LBG40028823",
-       "from": "2027-01-01",
+       "from": "2027-07-01",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 57/2003 zuletzt geändert durch LGBl. Nr. 97/2025",
        "sha256": "33641f0718aa1c27d571ebbeafd512a0b672f84cdd65b51af101b87f970775d3"
@@ -261004,9 +261191,9 @@
    "slug": "tmv-2024",
    "abk": "Bgld. TMV 2024",
    "kurztitel": "Burgenländische Tiermaterialienverordnung 2024",
-   "titel": "Verordnung des Landeshauptmannes von Burgenland vom 19. August 2024 über das Sammeln, Lagern, Abliefern, Befördern und Beseitigen von nicht für den menschlichen Verzehr bestimmten tierischen Nebenprodukten und Materialien (Burgenländische Tiermaterialienverordnung 2024 - Bgld. TMV 2024)",
+   "titel": "",
    "stamm": "LGBl. Nr. 52/2024",
-   "documents": 9,
+   "documents": 11,
    "provisions": [
     {
      "apa": "§ 0",
@@ -261017,7 +261204,8 @@
        "from": "2024-08-28",
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 52/2024",
-       "sha256": "dfc22d37cfe521f5c40d693ffb30f8d343382d09de1f289c9821237a469d0475"
+       "sha256": "dfc22d37cfe521f5c40d693ffb30f8d343382d09de1f289c9821237a469d0475",
+       "aenderung": "LGBl. Nr. 76/2026"
       }
      ]
     },
@@ -261080,9 +261268,16 @@
       {
        "id": "LBG40026844",
        "from": "2024-08-28",
-       "to": null,
+       "to": "2026-11-30",
        "kundmachungsorgan": "LGBl. Nr. 52/2024",
        "sha256": "9b58b4c18d4d4804a24d5adead2de73013f60afa122c61163923764511aaea95"
+      },
+      {
+       "id": "LBG40029782",
+       "from": "2026-12-01",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 52/2024 zuletzt geändert durch LGBl. Nr. 76/2026",
+       "sha256": "e7f061763aa97c72bbaea8b532f5b01de6f30f3366aaad3aea0e2ff6f7fdc6ab"
       }
      ]
     },
@@ -261119,14 +261314,23 @@
       {
        "id": "LBG40026847",
        "from": "2024-08-28",
-       "to": null,
+       "to": "2026-11-09",
        "kundmachungsorgan": "LGBl. Nr. 52/2024",
        "sha256": "04d49896289f83d0d1264e3d2de071c98a0656c89ac84dfb83fe1c4619c5a9d3"
+      },
+      {
+       "id": "LBG40029783",
+       "from": "2026-11-10",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 52/2024 zuletzt geändert durch LGBl. Nr. 76/2026",
+       "sha256": "9dba69578bc6be2513fd986edc13f012a510a945f99f4b8228b217c15f80589d"
       }
      ]
     }
    ],
-   "materialien": [],
+   "materialien": [
+    "LGBl. Nr. 76/2026"
+   ],
    "not_in_force": [],
    "data_notes": []
   },
@@ -286589,7 +286793,7 @@
    "kurztitel": "Burgenländisches Wohnbauförderungsgesetz 2018",
    "titel": "",
    "stamm": "LGBl. Nr. 60/2018",
-   "documents": 31,
+   "documents": 33,
    "provisions": [
     {
      "apa": "§ 0",
@@ -286608,7 +286812,7 @@
        "to": null,
        "kundmachungsorgan": "LGBl. Nr. 60/2018 zuletzt geändert durch LGBl. Nr. 100/2024",
        "sha256": "ba4bd07646826ba0ac135f70245a54cc08a323a37a639f4dd3601032dcff7edc",
-       "aenderung": "LGBl. Nr. 100/2024 (XXII. Gp. RV 2745 AB 2774 ) LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233]"
+       "aenderung": "LGBl. Nr. 100/2024 (XXII. Gp. RV 2745 AB 2774 ) LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233] LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
       }
      ]
     },
@@ -286933,9 +287137,16 @@
       {
        "id": "LBG40029297",
        "from": "2026-05-13",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 60/2018 zuletzt geändert durch LGBl. Nr. 40/2026",
        "sha256": "22a281209828adfb9560598b8a1a621a918f55d2b219d87c543f2a39b5774746"
+      },
+      {
+       "id": "LBG40029814",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 60/2018 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "534f7a8af0e2cf0dee9cd0f8e423b5a7ace6cc4cb1e9ee210b721ca00e014970"
       }
      ]
     },
@@ -286953,15 +287164,22 @@
       {
        "id": "LBG40029298",
        "from": "2026-05-13",
-       "to": null,
+       "to": "2026-11-23",
        "kundmachungsorgan": "LGBl. Nr. 60/2018 zuletzt geändert durch LGBl. Nr. 40/2026",
        "sha256": "dc39d4605f4d98bf83c5dd0a83aeb6f69b8608c4d7be786f872023704634b022"
+      },
+      {
+       "id": "LBG40029815",
+       "from": "2026-11-24",
+       "to": null,
+       "kundmachungsorgan": "LGBl. Nr. 60/2018 zuletzt geändert durch LGBl. Nr. 79/2026",
+       "sha256": "3b9171049cbed9e9f124ff93a87215c0e16eb4253a1787cd3045178cf846af21"
       }
      ]
     }
    ],
    "materialien": [
-    "LGBl. Nr. 100/2024 (XXII. Gp. RV 2745 AB 2774 ) LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233]"
+    "LGBl. Nr. 100/2024 (XXII. Gp. RV 2745 AB 2774 ) LGBl. Nr. 40/2026 (XXIII. Gp. RV 0631 AB 0650 ) [CELEX Nr. 32022L2041, 32024L1233] LGBl. Nr. 79/2026 (XXIII. Gp. RV 0911 AB 0930 ) [CELEX Nr. 32023L1791, 32024L1275]"
    ],
    "not_in_force": [],
    "data_notes": []
